@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R | All Coding Languages</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/language-page.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+    
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="../../index.html" style="text-decoration: none; color: inherit;">
+                <span class="blink">[</span> ALL-CODE <span class="blink">]</span>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="../../index.html" class="nav-link">ARCHIVE</a>
+            <a href="#" class="nav-link active">R</a>
+        </div>
+    </nav>
+
+    <main class="language-page">
+        <div class="lang-hero" style="--lang-color: #276DC3;">
+            <div class="lang-hero-content">
+                <div class="lang-icon-large">
+                    <svg viewBox="0 0 200 200">
+                        <circle cx="50" cy="50" r="30" fill="none" stroke="#276DC3" stroke-width="6"/>
+                        <circle cx="50" cy="50" r="10" fill="#276DC3"/>
+                        <path d="M80 120 L120 80 L150 80 L150 120" stroke="#276DC3" stroke-width="6" fill="none" stroke-linecap="round"/>
+                        <line x1="120" y1="80" x2="120" y2="120" stroke="#276DC3" stroke-width="6"/>
+                    </svg>
+                </div>
+                <h1 class="lang-title">R</h1>
+                <p class="lang-subtitle">Statistical Computing & Graphics</p>
+                <div class="lang-meta">
+                    <span class="meta-item">Created: 1993</span>
+                    <span class="meta-item">Based on: S language</span>
+                    <span class="meta-item">Use-case: Data Science</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content-grid">
+                <section class="info-panel">
+                    <h2 class="panel-title">// OVERVIEW</h2>
+                    <p>R is a statistical computing language and environment designed for data analysis and visualization. It provides extensive statistical modeling capabilities and a rich ecosystem of packages through CRAN.</p>
+                    
+                    <div class="feature-list">
+                        <div class="feature">
+                            <span class="feature-icon">📊</span>
+                            <div>
+                                <h4>Statistical Analysis</h4>
+                                <p>Comprehensive statistics</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📈</span>
+                            <div>
+                                <h4>Data Visualization</h4>
+                                <p>ggplot2, lattice, base graphics</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📦</span>
+                            <div>
+                                <h4>Vast Ecosystem</h4>
+                                <p>18000+ CRAN packages</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="code-panel">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-btn close"></span>
+                            <span class="terminal-btn minimize"></span>
+                            <span class="terminal-btn maximize"></span>
+                            <span class="terminal-title">examples.txt</span>
+                        </div>
+                        <div class="terminal-body code-body">
+                            <pre id="code-display"></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="use-cases">
+                    <h2 class="panel-title">// USE CASES</h2>
+                    <div class="use-case-grid">
+                        <div class="use-case-card">
+                            <h4>Academic Research</h4>
+                            <p>Statistical analysis</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Data Analysis</h4>
+                            <p>Exploratory data analysis</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Visualization</h4>
+                            <p>Publishing-quality graphics</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Bioinformatics</h4>
+                            <p>Genomics analysis</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="resources">
+                    <h2 class="panel-title">// RESOURCES</h2>
+                    <div class="resource-links">
+                        <a href="https://www.r-project.org" class="resource-link" target="_blank">
+                            <span class="link-icon">🌐</span>
+                            <div>
+                                <h4>Official Website</h4>
+                                <p>r-project.org</p>
+                            </div>
+                        </a>
+                        <a href="https://cran.r-project.org" class="resource-link" target="_blank">
+                            <span class="link-icon">📚</span>
+                            <div>
+                                <h4>CRAN Repository</h4>
+                                <p>cran.r-project.org</p>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+            </div>
+
+            <div class="nav-footer">
+                <a href="../../index.html" class="back-link">← BACK TO ARCHIVE</a>
+                <div class="lang-nav">
+                    <a href="../bash/bash.html" class="lang-nav-link">NEXT: BASH →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        fetch('examples.txt')
+            .then(response => response.text())
+            .then(text => {
+                document.getElementById('code-display').textContent = text;
+            });
+    </script>
+</body>
+</html>

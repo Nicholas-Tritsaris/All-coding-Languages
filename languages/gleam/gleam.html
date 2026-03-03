@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gleam | All Coding Languages</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/language-page.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="../../index.html" style="text-decoration: none; color: inherit;">
+                <span class="blink">[</span> ALL-CODE <span class="blink">]</span>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="../../index.html" class="nav-link">ARCHIVE</a>
+            <a href="#" class="nav-link active">GLEAM</a>
+        </div>
+    </nav>
+    <main class="language-page">
+        <div class="lang-hero" style="--lang-color: #FFAB00;">
+            <div class="lang-hero-content">
+                <div class="lang-icon-large">
+                    <svg viewBox="0 0 200 200">
+                        <circle cx="100" cy="100" r="60" fill="none" stroke="#FFAB00" stroke-width="6"/>
+                        <path d="M80 70 L120 70 L140 100 L120 130 L80 130 L60 100 Z" fill="#FFAB00"/>
+                    </svg>
+                </div>
+                <h1 class="lang-title">GLEAM</h1>
+                <p class="lang-subtitle">ML-like Language</p>
+                <div class="lang-meta">
+                    <span class="meta-item">Created: 2016</span>
+                    <span class="meta-item">Creator: Louis Pilfold</span>
+                    <span class="meta-item">Compiles to: BEAM VM</span>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content-grid">
+                <section class="info-panel">
+                    <h2 class="panel-title">// OVERVIEW</h2>
+                    <p>Gleam is a friendly language for building type-safe, scalable systems. It compiles to both Erlang and JavaScript with strong type inference.</p>
+                    <div class="feature-list">
+                        <div class="feature">
+                            <span class="feature-icon">📝</span>
+                            <div>
+                                <h4>Typed</h4>
+                                <p>Strong type system</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <h4>Dual Compilation</h4>
+                                <p>Erlang & JavaScript</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎯</span>
+                            <div>
+                                <h4>Scalable</h4>
+                                <p>Concurrent systems</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="code-panel">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-btn close"></span>
+                            <span class="terminal-btn minimize"></span>
+                            <span class="terminal-btn maximize"></span>
+                            <span class="terminal-title">examples.txt</span>
+                        </div>
+                        <div class="terminal-body code-body">
+                            <pre id="code-display"></pre>
+                        </div>
+                    </div>
+                </section>
+                <section class="use-cases">
+                    <h2 class="panel-title">// USE CASES</h2>
+                    <div class="use-case-grid">
+                        <div class="use-case-card">
+                            <h4>Web Services</h4>
+                            <p>Backend APIs</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Concurrent</h4>
+                            <p>Distributed systems</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Full Stack</h4>
+                            <p>Frontend & Backend</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h4>Telecom</h4>
+                            <p>Erlang applications</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="resources">
+                    <h2 class="panel-title">// RESOURCES</h2>
+                    <div class="resource-links">
+                        <a href="https://gleam.run" class="resource-link" target="_blank">
+                            <span class="link-icon">🌐</span>
+                            <div>
+                                <h4>Official Website</h4>
+                                <p>gleam.run</p>
+                            </div>
+                        </a>
+                        <a href="https://tour.gleam.run" class="resource-link" target="_blank">
+                            <span class="link-icon">📚</span>
+                            <div>
+                                <h4>Language Tour</h4>
+                                <p>Interactive guide</p>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+            </div>
+            <div class="nav-footer">
+                <a href="../../index.html" class="back-link">← BACK TO ARCHIVE</a>
+                <div class="lang-nav">
+                    <a href="../../index.html" class="lang-nav-link">MORE LANGUAGES →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="../../js/main.js"></script>
+    <script>
+        fetch('examples.gleam')
+            .then(response => response.text())
+            .then(text => {
+                document.getElementById('code-display').textContent = text;
+            });
+    </script>
+</body>
+</html>
