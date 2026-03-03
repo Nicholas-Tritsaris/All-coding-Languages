@@ -74,3 +74,35 @@ document.addEventListener('mousemove', (e) => {
     
     hero.style.backgroundPosition = `${x}px ${y}px`;
 });
+
+// Theme Toggle
+const themeToggle = document.getElementById('themeToggle');
+
+function initializeTheme() {
+    const savedTheme = localStorage.getItem('theme') || 'default';
+    
+    if (savedTheme === 'cyberpunk') {
+        document.body.classList.add('theme-cyberpunk');
+        themeToggle.textContent = '◈ DEFAULT';
+    } else {
+        document.body.classList.remove('theme-cyberpunk');
+        themeToggle.textContent = '◈ CYBERPUNK';
+    }
+}
+
+themeToggle.addEventListener('click', () => {
+    const currentTheme = localStorage.getItem('theme') || 'default';
+    
+    if (currentTheme === 'cyberpunk') {
+        localStorage.setItem('theme', 'default');
+        document.body.classList.remove('theme-cyberpunk');
+        themeToggle.textContent = '◈ CYBERPUNK';
+    } else {
+        localStorage.setItem('theme', 'cyberpunk');
+        document.body.classList.add('theme-cyberpunk');
+        themeToggle.textContent = '◈ DEFAULT';
+    }
+});
+
+// Initialize theme on page load
+initializeTheme();

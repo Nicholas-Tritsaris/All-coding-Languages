@@ -13,6 +13,20 @@
     --font-retro: 'VT323', monospace;
 }
 
+/* Cyberpunk Theme */
+body.theme-cyberpunk {
+    --bg-primary: #0d0221;
+    --bg-secondary: #1a0033;
+    --bg-card: #2a0547;
+    --accent-cyan: #00ff88;
+    --accent-pink: #ff006e;
+    --accent-yellow: #ffbe0b;
+    --accent-green: #08ffc8;
+    --text-primary: #00ff88;
+    --text-secondary: #666;
+    --border-glow: rgba(0, 255, 136, 0.5);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -126,6 +140,31 @@ body {
 
 .nav-link:hover::after {
     width: 100%;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background: transparent;
+    border: 1px solid var(--accent-cyan);
+    color: var(--accent-cyan);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-retro);
+    font-size: 0.85rem;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px var(--accent-cyan);
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.2) inset;
+}
+
+.theme-toggle:hover {
+    background: rgba(0, 240, 255, 0.1);
+    box-shadow: 0 0 15px var(--accent-cyan), 0 0 10px rgba(0, 240, 255, 0.2) inset;
+    transform: scale(1.05);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
 }
 
 /* Hero Section */
